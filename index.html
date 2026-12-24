@@ -1,84 +1,106 @@
 <!DOCTYPE html>
 <html lang="sw">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Lugata Knowledge Hub - Duka la Vitabu</title>
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-      margin: 0;
-      padding: 0;
-      background-color: #f4f4f9;
-      color: #333;
-    }
-    header {
-      background-color: #1a237e;
-      color: white;
-      text-align: center;
-      padding: 25px 15px;
-    }
-    .container {
-      max-width: 800px;
-      margin: 20px auto;
-      padding: 0 15px;
-    }
-    .book-card {
-      background: white;
-      border-radius: 8px;
-      padding: 20px;
-      margin-bottom: 20px;
-      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
-    }
-    .book-title {
-      font-size: 20px;
-      font-weight: bold;
-      color: #1a237e;
-      margin-top: 0;
-    }
-    .price {
-      font-size: 18px;
-      font-weight: bold;
-      color: #2e7d32;
-      margin: 10px 0;
-    }
-    .buy-btn {
-      display: inline-block;
-      background-color: #ff6f00;
-      color: white;
-      text-decoration: none;
-      padding: 12px 20px;
-      border-radius: 5px;
-      font-weight: bold;
-    }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lugata Knowledge Hub - Duka la Vitabu</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f9;
+            margin: 0;
+            padding: 0;
+            color: #333;
+        }
+        header {
+            background-color: #1a237e;
+            color: white;
+            text-align: center;
+            padding: 30px 15px;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 28px;
+        }
+        header p {
+            margin: 10px 0 0;
+            font-size: 16px;
+            opacity: 0.9;
+        }
+        .container {
+            max-width: 800px;
+            margin: 25px auto;
+            padding: 0 15px;
+        }
+        .book-card {
+            background: white;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+        }
+        .book-title {
+            margin-top: 0;
+            color: #1a237e;
+            font-size: 22px;
+        }
+        .price {
+            font-weight: bold;
+            color: #2e7d32;
+            font-size: 18px;
+            margin: 12px 0;
+        }
+        .btn {
+            display: inline-block;
+            background-color: #ff6f00;
+            color: white;
+            text-decoration: none;
+            padding: 12px 24px;
+            border-radius: 5px;
+            font-weight: bold;
+            font-size: 16px;
+        }
+        .btn:hover {
+            background-color: #e65100;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #666;
+            font-size: 14px;
+        }
+    </style>
 </head>
 <body>
 
-  <header>
-    <h1>Lugata Knowledge Hub</h1>
-    <p>Karibu ujipatie vitabu bora vya maarifa na mafanikio</p>
-  </header>
+    <header>
+        <h1>Lugata Knowledge Hub</h1>
+        <p>Jipatie vitabu bora kwa ajili ya maarifa na mafanikio</p>
+    </header>
 
-  <div class="container">
-    
-    <!-- KITABU CHA KWANZA -->
-    <div class="book-card">
-      <h2 class="book-title">digital media manager/h2>
-      <p>kusimamia na kufatilia account za social media.</p>
-      <p class="price">Bei: TZS 9500</p>
-      <a https://selar.com/1v7e73x638 class="buy-btn">Nunua Sasa (Selar)</a>
+    <div class="container">
+
+        <!-- KITABU CHA KWANZA -->
+        <div class="book-card">
+            <h2 class="book-title">Digital Media Manager</h2>
+            <p>Kusimamia na kufuatilia account za social media.</p>
+            <p class="price">Bei: TZS 9,500</p>
+            <a href="https://selar.com/1v7e73x638" class="btn" target="_blank">Nunua Sasa (Selar)</a>
+        </div>
+
+        <!-- KITABU CHA PILI (Utajaza baadae ukikiweka Selar) -->
+        <div class="book-card">
+            <h2 class="book-title">Jina la Kitabu Chako cha Pili</h2>
+            <p>Maelezo mafupi kuhusu kitabu hiki na faida zake kwa msomaji.</p>
+            <p class="price">Bei: TZS 15,000</p>
+            <a href="#" class="btn">Kinakuja Hivi Karibuni</a>
+        </div>
+
     </div>
 
-    <!-- KITABU CHA PILI -->
-    <div class="book-card">
-      <h2 class="book-title">Jina la Kitabu Chako cha Pili</h2>
-      <p>Maelezo mafupi kuhusu kitabu hiki na faida zake kwa msomaji.</p>
-      <p class="price">Bei: TZS 15,000</p>
-      <a href="WEKA_LINK_YAKO_YA_SELAR_HAPA" class="buy-btn">Nunua Sasa (Selar)</a>
-    </div>
-
-  </div>
+    <footer>
+        &copy; 2026 Lugata Knowledge Hub. Haki zote zimehifadhiwa.
+    </footer>
 
 </body>
 </html>
